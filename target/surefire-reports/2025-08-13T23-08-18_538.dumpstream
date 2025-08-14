@@ -1,0 +1,5 @@
+# Created at 2025-08-13T23:08:18.738
+Boot Manifest-JAR contains absolute paths in classpath 'H:\PROJETO PARA VAGA QA\automacao_api\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

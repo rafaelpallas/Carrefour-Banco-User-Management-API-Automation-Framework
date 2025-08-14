@@ -1,0 +1,4 @@
+com\qa\AppTest.class
+com\qa\utils\AuthUtils.class
+com\qa\BaseTest.class
+com\qa\tests\UserApiTest.class
